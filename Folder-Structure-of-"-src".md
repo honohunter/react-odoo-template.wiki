@@ -15,8 +15,11 @@ let's look at the files and the directories inside `/src` folder and explain the
     ├── reducers
     ├── themes
     ├── app.jsx
-    ├── index.html
+    ├── index.html 
     ├── index.jsx
     ├── index.scss
 ```
-1.  **`/api`**: This folder will contain one or a set of `.js` files that implement the communication between your report/dashboard and Odoo using HTTP requests, RPC calls or something else,     
+1.  **`/api`**: This directory will contain one or a set of `.js` files that implement the communication between your report/dashboard and Odoo using HTTP requests, RPC calls, or something else. This communication handled by various libraries like [axios](https://github.com/axios/axios) or the default useFetch function provided by React, it's totally up to you how to implement this communication but it's preferable to use [axios](https://github.com/axios/axios) since it supports both [async/await](https://javascript.info/async-await) syntax also native [promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
+
+2. **`/assets`**: This directory will contain all static assets that you will use in your report/dashboard like images, fonts, SVG's, ...etc.
+
