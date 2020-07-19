@@ -1,6 +1,6 @@
 As we sow in the ["What's inside?"](https://github.com/honohunter/react-odoo-template#whats-inside) section we talk about the files and directories at the top-level that we will see in this project.
 
-The main folder that will contain all of the code related to what you will see on the front-end of your report/dashboard such as your report/dashboard header or a page template which makes it the most important folder in the project because it will contain your code-splitting logic of the report/dashboard.
+The main folder that will contain all of the code related to what you will see on the front-end of your project such as your report/dashboard header or a page template which makes it the most important folder in the project because it will contain your code-splitting logic of the report/dashboard.
 
 let's look at the files and the directories inside `/src` folder and explain the logic behind them (this logic is not fixed, it can be changed over time):
 
@@ -23,3 +23,8 @@ let's look at the files and the directories inside `/src` folder and explain the
 
 2. **`/assets`**: This directory will contain all static assets that you will use in your report/dashboard like images, fonts, SVG's, ...etc.
 
+3. **`/components`** : This directory will contain all stateless component in your project (see [this](https://programmingwithmosh.com/javascript/stateful-stateless-components-react/)).
+
+4. **`/containers`** : This directory will contain all stateful component in your project (see [this](https://programmingwithmosh.com/javascript/stateful-stateless-components-react/)).
+
+5. **`/features`**: (optional in case of [Redux](https://redux.js.org/) usage). This directory will hold the logic when [Redux](https://redux.js.org/) is used, basically for every stateful component there will be a `.js` file that implement the action that is produced by the component
