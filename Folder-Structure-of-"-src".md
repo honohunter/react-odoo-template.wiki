@@ -27,4 +27,8 @@ let's look at the files and the directories inside `/src` folder and explain the
 
 4. **`/containers`** : This directory will contain all stateful component in your project (see [this](https://programmingwithmosh.com/javascript/stateful-stateless-components-react/)).
 
-5. **`/features`**: (optional in case of [Redux](https://redux.js.org/) usage). This directory will hold the logic when [Redux](https://redux.js.org/) is used, basically for every stateful component there will be a `.js` file that implement the action that is produced by the component
+5. **`/features`**: (optional in case of [Redux](https://redux.js.org/) usage). This directory will hold the logic when [Redux](https://redux.js.org/) is used, basically for every stateful component there will be a `.js` file that implement the [Action](https://redux.js.org/basics/actions) that is produced by the component.
+
+6. **`/reducers`**: (optional in case of [Redux](https://redux.js.org/) usage). This directory will contain [Reducers](https://redux.js.org/basics/reducers) which specify how the application's state changes in response to [Action](https://redux.js.org/basics/actions) sent to the [Store](https://link).
+
+7. **`/themes`**: (optional). this folder will contain a `.js` files that hold your [css in js](https://cssinjs.org/) themes.
